@@ -1,0 +1,122 @@
+/*
+====================================
+Large Screen - Others
+====================================
+*/
+@media screen and (min-width: 1200px) and (max-width: 1540px) {
+	
+}
+	
+
+/*
+====================================
+Medium Screen - Others
+====================================
+*/
+@media screen and (min-width: 992px) and (max-width: 1199px) {
+
+}
+
+/*
+====================================
+Small Screen - Tablate
+====================================
+*/
+@media screen and (min-width: 768px) and (max-width: 991px) {
+
+    .main-wrapper {
+        padding-right: 50px;
+    }
+}
+/*
+====================================
+Small Screen - Mobile
+====================================
+*/
+@media screen and (max-width: 767px) {
+
+    .main-wrapper .logo {
+        width: 100%;
+    }
+
+    .main-content-box {
+	padding-inline: 17px;
+}
+
+    .main-area {
+	padding-top: 0;
+	padding-inline: 0;
+	padding-bottom: 21px;
+}
+.main-wrapper {
+	padding: 0;
+}
+.content-top h2 {
+	font-size: 25px;
+	letter-spacing: -0.8px;
+	max-width: 235px;
+	margin-bottom: 20px;
+}
+.content-top {
+	padding-bottom: 17px;
+	text-align: center;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding-top: 173px;
+}
+.content-top h2 span {
+	font-size: 28px;
+}
+.content-top p {
+    padding-inline: 7px;
+    line-height: 110%;
+}
+
+.content-block {
+	padding-top: 15px;
+	padding-inline: 20px;
+	gap: 40px;
+}
+.single-input input {
+	padding: 10px;
+	padding-right: 14px;
+	font-size: 16px;
+	line-height: normal;
+	letter-spacing: -0.32px;
+}
+.content-block h4 {
+	font-size: 22px;
+	letter-spacing: -0.6px;
+}
+.form-area form {
+	margin-top: -30px;
+	gap: 15px;
+}
+.single-checkbox label {
+	font-size: 16px;
+	font-weight: 300;
+	line-height: 118%;
+}
+.nav-actions button {
+	display: flex;
+	height: 44px;
+	padding: 10px;
+	font-size: 17px;
+}
+
+#BlockTwo .content-block {
+	gap: 10px;
+}
+	
+}
+
+@media screen and (max-width: 575px) {
+	
+
+}
+
+@media screen and (max-width: 350px) {
+
+
+}

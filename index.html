@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <title>Welcome</title>
+        <link rel="icon" href="images/favicon.png">
+        <link href="https://db.onlinewebfonts.com/c/f8050d3eba233789723ee5771403666d?family=Pragmatica" rel="stylesheet" type="text/css" />
+        <link rel="stylesheet" href="css/bootstrap.rtl.css">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="css/responsive.css">
+    </head>
+    <body>
+        <main class="main-area">
+            <div class="main-wrapper">
+                <div class="logo">
+                    <a href="index.html">
+                        <img class="d-none d-md-block" src="images/logo-desktop.svg" alt="">
+                        <img class="d-md-none" src="images/logo-mobile.svg" alt="">
+                    </a>
+                </div>
+                <div class="main-content-box">
+                    <div class="content-top">
+                        <h2>טורניר הפאדל הגדול <strong>יוצא לדרך!</strong>
+                        </h2>
+                        <p>מספר מוגבל של זוגות יזכו להגיע לטורניר פאדל אקסקלוסיבי ואולי - לעלות לגמר ולזכות בפרסים שווים!</p>
+                    </div>
+                    <div class="step-card active" id="BlockOne">
+                        <div class="content-block">
+                            <div class="inner-block-top text-center">
+                                <p>הפרס למקום הראשון?</p>
+                                <h4>זוג כרטיסים לרולאן גרוס בפריז <br> כולל טיסות ואירוח! </h4>
+                            </div>
+                            <h4>אז שנכיר?</h4>
+                            <div class="form-area">
+                                <form action="">
+                                    <div class="single-input">
+                                        <label for="f-name">מה השם המלא שלך?</label>
+                                        <input type="text" placeholder="שם מלא" id="f-name">
+                                    </div>
+                                    <div class="single-input">
+                                        <label for="partners">ושל הפרטנר.ית שלך?</label>
+                                        <input type="text" placeholder="שם הפרטנר.ית" id="partners">
+                                    </div>
+                                    <div class="single-input">
+                                        <label for="phone">מה מספר הטלפון שלך?</label>
+                                        <input type="tel" placeholder="טלפון" id="phone">
+                                    </div>
+                                    <div class="single-input">
+                                        <label for="coach">מה שם המאמן שלכם?</label>
+                                        <input type="text" placeholder="שם המאמן" id="coach">
+                                    </div>
+                                    <div class="single-input">
+                                        <label for="padel">כמה פעמים בשבוע אתם משחקים פאדל?</label>
+                                        <input type="text" placeholder="משחקים x פעמים בשבוע" id="padel">
+                                    </div>
+                                    <div class="single-input">
+                                        <label for="level">איזה רמה את.ה מגדיר.ה את עצמך?</label>
+                                        <div class="select-item">
+                                            <select name="" id="level">
+                                                <option selected hidden>בחרו רמה</option>
+                                                <option value="beginner">מתחיל/ה</option>
+                                                <option value="intermediate">בינוני/ת</option>
+                                                <option value="advanced">מתקדם/ת</option>
+                                                <option value="expert">מומחה/ית</option>
+                                            </select>
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                                <path d="M6 9L12 15L18 9" stroke="#183F2A" style="stroke:#183F2A;stroke:color(display-p3 0.0941 0.2471 0.1647);stroke-opacity:1;" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <div class="single-checkbox">
+                                        <input type="checkbox" id="checkbox1">
+                                        <div class="custom-checkbox">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-check" viewBox="0 0 16 16">
+                                                <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425z" />
+                                            </svg>
+                                        </div>
+                                        <label for="checkbox1"> קראתי והסכמתי ל <a href="#">תנאי השימוש</a>
+                                        </label>
+                                    </div>
+                                    <div class="single-checkbox">
+                                        <input type="checkbox" id="checkbox2">
+                                        <div class="custom-checkbox">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-check" viewBox="0 0 16 16">
+                                                <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425z" />
+                                            </svg>
+                                        </div>
+                                        <label for="checkbox2">אני מאשר/ת כי אני מעל גיל 18</label>
+                                    </div>
+                                    <div class="nav-actions">
+                                        <button class="more-details-btn" data-tab="BlockThree">לפרטים נוספים</button>
+                                        <button class="submit-btn" data-tab="BlockTwo">שלח טופס</button>
+                                    </div>
+                                    <div class="terms-note">
+                                        <p>*מספר המקומות מוגבל</p>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card" id="BlockTwo">
+                        <div class="content-block">
+                            <h4>תודה על ההרשמה!</h4>
+                            <div class="thank-you-text">
+                                <p>ממש בקרוב ניצור איתכם קשר במספר הטלפון שכתבתם לנו, בינתיים... תעבדו על המהלכים שלכם ותהנו מ-Perrier קר אחרי המשחק <br>
+                                    <a href="#">פספסתם את הפרטים על הפעילות?</a>
+                                </p>
+                            </div>
+                            <div class="nav-actions">
+                                <button class="submit-btn" data-tab="BlockThree">לפרטים נוספים</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card" id="BlockThree">
+                        <div class="content-block">
+                            <h4>פרטים נוספים</h4>
+                            <div class="details-accordion-box">
+                                <div class="details-accordion-item">
+                                    <div class="accordion-header">
+                                        <p>מה צריך לעשות כדי לזכות?</p>
+                                        <div class="icon">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                                <path d="M6 9L12 15L18 9" stroke="#FDD800" stroke-opacity="0.5" style="stroke:#FDD800;stroke:color(display-p3 0.9922 0.8471 0.0000);stroke-opacity:0.5;" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <div class="accordion-content">
+                                        <ul class="list-number">
+                                            <li>להירשם כאן למטה יחד עם הפרטנר שלכם למשחק.</li>
+                                            <li>להגיע לשלב המוקדמות - בו תשחקו נגד זוג נוסף. ניצחתם? עליתם לגמר!</li>
+                                            <li>להגיע לגמר הגדול - בו תוכלו לזכות בפרסים שווים!</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="details-accordion-item">
+                                    <div class="accordion-header">
+                                        <p>מה צריך לעשות כדי לזכות?</p>
+                                        <div class="icon">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                                <path d="M6 9L12 15L18 9" stroke="#FDD800" stroke-opacity="0.5" style="stroke:#FDD800;stroke:color(display-p3 0.9922 0.8471 0.0000);stroke-opacity:0.5;" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <div class="accordion-content">
+                                        <ul>
+                                            <li>מקום 3 - ערכת פרייה ממותגת אישית זוגית הכוללת.</li>
+                                            <li>מקום 2 - מנוי זוגי שנתי לאחד ממגרשי הפאדל היוקרתיים בישראל.</li>
+                                            <li>
+                                                <strong>מקום 1 - זוג כרטיסים לרולאן גרוס בפריז כולל טיסות ואירוח!</strong>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="details-accordion-item">
+                                    <div class="accordion-header">
+                                        <p>שאלה נוספת</p>
+                                        <div class="icon">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                                <path d="M6 9L12 15L18 9" stroke="#FDD800" stroke-opacity="0.5" style="stroke:#FDD800;stroke:color(display-p3 0.9922 0.8471 0.0000);stroke-opacity:0.5;" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <div class="accordion-content">
+                                        <p>לורם איפסום דולור סיט אמט, קונסקטורר אדיפיסינג אלית.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="nav-actions">
+                                <button class="submit-btn" data-tab="BlockOne">קחו אותי להרשמה!</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <script src="js/jquery-3.4.1.min.js"></script>
+        <script src="js/scripts.js"></script>
+    </body>
+</html>
